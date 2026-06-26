@@ -1,0 +1,35 @@
+# Colour, BrightColour
+# 0, 8  -- Black
+# 1, 9  -- Red
+# 2, 10 -- Green
+# 3, 11 -- Yellow
+# 4, 12 -- Blue
+# 5, 13 -- Magenta
+# 6, 14 -- Cyan
+# 7, 15 -- White
+
+palette = 0=#060A08
+palette = 1=#9E4B4B
+palette = 2=#FFC252
+palette = 3=#ECC04F
+palette = 4=#3E6B7A
+palette = 5=#8C5E78
+palette = 6=#5FA59D
+palette = 7=#DFDCD6
+
+palette = 8=#566B5E
+palette = 9=#B85D5D
+palette = 10=#FFC252
+palette = 11=#FFE29E
+palette = 12=#5A8B9C
+palette = 13=#A67B92
+palette = 14=#7FC4BC
+palette = 15=#EAE6E1
+
+background = #0B100D
+foreground = #DFDCD6
+
+cursor-color = #FFE29E
+
+selection-background = #1D2A21
+selection-foreground = #EAE6E1

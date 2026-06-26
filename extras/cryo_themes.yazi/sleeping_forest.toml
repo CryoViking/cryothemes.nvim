@@ -1,0 +1,28 @@
+[manager]
+	# TODO: attach sublime style color scheme file at some point for preview code highlighting.
+
+	cwd = { fg = "#FFC252", italic = true }
+
+	# hovered
+	hovered         = { bg = "#1D2A21" }
+	preview_hovered = { bg = "#1D2A21" }
+
+	# find
+	find_keyword  = { fg = "#060A08", bg = "#FFC252", bold = true }
+	find_position = { fg = "#FFC252", bg = "#1D2A21", bold = true }
+
+	# tab
+	tab_active   = { fg = "#FFC252", bg = "#080C0A" }
+	tab_inactive = { fg = "#6E8B75", bg = "#080C0A" }
+	tab_width    = 1
+
+	# count
+	count_selected = { fg = "#060A08", bg = "#3E6B7A" }
+	count_copied   = { fg = "#060A08", bg = "#FFC252" }
+	count_cut      = { fg = "#060A08", bg = "#9E4B4B" }
+
+	# border
+	border_symbol = "│"
+	border_style  = { fg = "#425447" }
+
+[mode]
