@@ -1,4 +1,4 @@
-local Util = require("tokyonight.util")
+local Util = require("cryo_themes.util")
 
 local M = {}
 
@@ -13,13 +13,13 @@ function M.get(c, opts)
     NeoTreeDimText             = { fg = c.fg_gutter },
     NeoTreeFileName            = { fg = c.fg_sidebar },
     NeoTreeGitModified         = { fg = c.orange },
-    NeoTreeGitStaged           = { fg = c.green1 },
+    NeoTreeGitStaged           = { fg = c.git.add },
     NeoTreeGitUntracked        = { fg = c.magenta },
     NeoTreeNormal              = { fg = c.fg_sidebar, bg = c.bg_sidebar },
     NeoTreeNormalNC            = { fg = c.fg_sidebar, bg = c.bg_sidebar },
-    NeoTreeTabActive           = { fg = c.blue, bg = c.bg_dark, bold = true },
-    NeoTreeTabInactive         = { fg = c.dark3, bg = dark },
-    NeoTreeTabSeparatorActive  = { fg = c.blue, bg = c.bg_dark },
+    NeoTreeTabActive           = { fg = c.blue, bg = c.dark_bg, bold = true },
+    NeoTreeTabInactive         = { fg = c.dark_fg, bg = dark },
+    NeoTreeTabSeparatorActive  = { fg = c.blue, bg = c.dark_bg },
     NeoTreeTabSeparatorInactive= { fg = c.bg, bg = dark },
   }
 end

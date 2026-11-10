@@ -46,8 +46,8 @@ function M.setup(opts)
 	colors.bg_statusline = colors.dark_bg
 
 	-- Sidebar and floats are configruable
-	colors.bg_sidebar = opts.styles.sidebar == "transparent" and colors.none
-		or opts.styles.sidebar == "dark" and colors.dark_bg
+	colors.bg_sidebar = opts.styles.sidebars == "transparent" and colors.none
+		or opts.styles.sidebars == "dark" and colors.dark_bg
 		or colors.bg
 
 	colors.bg_float = opts.styles.floats == "transparent" and colors.none
@@ -57,7 +57,7 @@ function M.setup(opts)
 	colors.bg_visual = util.blend_bg(colors.cyan, 0.4)
 	colors.bg_search = colors.cyan
 	colors.fg_sidebar = colors.dark_fg
-	colors.fg_flaot = colors.fg
+	colors.fg_float = colors.fg
 
 	colors.error = colors.red
 	colors.todo = colors.todo_fg
