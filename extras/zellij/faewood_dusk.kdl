@@ -1,0 +1,19 @@
+// Faewood Dusk Zellij Colours
+// Add file to `CONFIG_DIR/themes` as per this:
+// https://zellij.dev/documentation/themes#getting-zellij-to-pick-up-the-theme
+
+themes {
+  faewood_dusk {
+    fg      "#E6D9C3"
+    bg      "#100C0D"
+    black   "#0A0809"
+    red     "#E5707E"
+    green   "#EDA85D"
+    yellow  "#F8DA81"
+    blue    "#7F8AE6"
+    magenta "#A07FE3"
+    cyan    "#7AB4EC"
+    white   "#E6D9C3"
+    orange  "#E8906C"
+  }
+}
