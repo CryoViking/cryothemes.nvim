@@ -3,10 +3,17 @@
 #   theme: cyberpunk
 #   theme_dirs: [~/NeovimAdaptus/cryo_themes.nvim/extras/yunshu]
 
-cloud:          "#00DFFF"   # clouds
-ridge:          "#9D00FF"   # mountain ridge and mist
-heading_top:    "#F0218B"   # block letters, top half
-heading_bottom: "#00DFFF"   # block letters, bottom half
+# Ramps: colours blended across the art. heading runs top to bottom through the
+# block letters; sky runs left to right through the clouds (fills are darkened).
+heading: ["#FFA54F", "#FF8C00", "#F0218B", "#C566FF", "#9D00FF", "#00DFFF"]
+sky:     ["#FF8C00", "#F0218B", "#9D00FF", "#00DFFF", "#66F0FF"]
+
+cloud:          "#00DFFF"   # cloud outlines when no sky ramp is set
+ridge:          "#9D00FF"   # mountain outlines
+ridge_fill:     "#460072"   # mountain interiors
+mist:           "#66F0FF"   # the ~ mist between mountains
+heading_top:    "#F0218B"   # block letters, top half (when no heading ramp)
+heading_bottom: "#00DFFF"   # block letters, bottom half (when no heading ramp)
 title:          "#F0218B"   # name, tagline line, panel titles (bold)
 text:           "#E0E0E0"   # values
 label:          "#888888"   # labels, rules, panel borders, quiet text

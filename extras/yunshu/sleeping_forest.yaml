@@ -3,10 +3,17 @@
 #   theme: sleeping_forest
 #   theme_dirs: [~/NeovimAdaptus/cryo_themes.nvim/extras/yunshu]
 
-cloud:          "#5FA59D"   # clouds
-ridge:          "#A67B92"   # mountain ridge and mist
-heading_top:    "#FFC252"   # block letters, top half
-heading_bottom: "#7FC4BC"   # block letters, bottom half
+# Ramps: colours blended across the art. heading runs top to bottom through the
+# block letters; sky runs left to right through the clouds (fills are darkened).
+heading: ["#FFE29E", "#FFC252", "#ECC04F", "#D89849", "#5FA59D", "#3E6B7A"]
+sky:     ["#FFC252", "#D89849", "#A67B92", "#5FA59D", "#5A8B9C"]
+
+cloud:          "#5FA59D"   # cloud outlines when no sky ramp is set
+ridge:          "#5A8B9C"   # mountain outlines
+ridge_fill:     "#1B3036"   # mountain interiors
+mist:           "#7FC4BC"   # the ~ mist between mountains
+heading_top:    "#FFC252"   # block letters, top half (when no heading ramp)
+heading_bottom: "#7FC4BC"   # block letters, bottom half (when no heading ramp)
 title:          "#FFC252"   # name, tagline line, panel titles (bold)
 text:           "#DFDCD6"   # values
 label:          "#6E8B75"   # labels, rules, panel borders, quiet text

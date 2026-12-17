@@ -3,10 +3,17 @@
 #   theme: fallout4_enhanced
 #   theme_dirs: [~/NeovimAdaptus/cryo_themes.nvim/extras/yunshu]
 
-cloud:          "#2cbba0"   # clouds
-ridge:          "#20807d"   # mountain ridge and mist
-heading_top:    "#90ffb7"   # block letters, top half
-heading_bottom: "#23D962"   # block letters, bottom half
+# Ramps: colours blended across the art. heading runs top to bottom through the
+# block letters; sky runs left to right through the clouds (fills are darkened).
+heading: ["#BDBFBD", "#90ffb7", "#23D962", "#2cbba0", "#26A69A", "#20807d"]
+sky:     ["#BDBFBD", "#90ffb7", "#23D962", "#26A69A", "#20807d"]
+
+cloud:          "#2cbba0"   # cloud outlines when no sky ramp is set
+ridge:          "#26A69A"   # mountain outlines
+ridge_fill:     "#0E3938"   # mountain interiors
+mist:           "#2cbba0"   # the ~ mist between mountains
+heading_top:    "#90ffb7"   # block letters, top half (when no heading ramp)
+heading_bottom: "#23D962"   # block letters, bottom half (when no heading ramp)
 title:          "#23D962"   # name, tagline line, panel titles (bold)
 text:           "#BDBFBD"   # values
 label:          "#1b733e"   # labels, rules, panel borders, quiet text

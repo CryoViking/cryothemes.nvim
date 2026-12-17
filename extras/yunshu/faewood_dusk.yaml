@@ -3,10 +3,17 @@
 #   theme: faewood_dusk
 #   theme_dirs: [~/NeovimAdaptus/cryo_themes.nvim/extras/yunshu]
 
-cloud:          "#BCA3EC"   # clouds
-ridge:          "#7F8AE6"   # mountain ridge and mist
-heading_top:    "#EDA85D"   # block letters, top half
-heading_bottom: "#A07FE3"   # block letters, bottom half
+# Ramps: colours blended across the art. heading runs top to bottom through the
+# block letters; sky runs left to right through the clouds (fills are darkened).
+heading: ["#F8DA81", "#EDA85D", "#E8906C", "#E5707E", "#A07FE3", "#7F8AE6"]
+sky:     ["#F8DA81", "#EDA85D", "#E8906C", "#E5707E", "#A07FE3", "#7F8AE6"]
+
+cloud:          "#BCA3EC"   # cloud outlines when no sky ramp is set
+ridge:          "#A07FE3"   # mountain outlines
+ridge_fill:     "#393E67"   # mountain interiors
+mist:           "#7AB4EC"   # the ~ mist between mountains
+heading_top:    "#EDA85D"   # block letters, top half (when no heading ramp)
+heading_bottom: "#A07FE3"   # block letters, bottom half (when no heading ramp)
 title:          "#EDA85D"   # name, tagline line, panel titles (bold)
 text:           "#E6D9C3"   # values
 label:          "#A39488"   # labels, rules, panel borders, quiet text
