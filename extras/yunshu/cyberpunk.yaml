@@ -1,0 +1,15 @@
+# cryo_themes cyberpunk: theme for the yunshu banner and status line (mcx banner, mcx statusline).
+# Use it from ~/.local/share/mcx/local/persona.yaml:
+#   theme: cyberpunk
+#   theme_dirs: [~/NeovimAdaptus/cryo_themes.nvim/extras/yunshu]
+
+cloud:          "#00DFFF"   # clouds
+ridge:          "#9D00FF"   # mountain ridge and mist
+heading_top:    "#F0218B"   # block letters, top half
+heading_bottom: "#00DFFF"   # block letters, bottom half
+title:          "#F0218B"   # name, tagline line, panel titles (bold)
+text:           "#E0E0E0"   # values
+label:          "#888888"   # labels, rules, panel borders, quiet text
+realm:          "#66F0FF"   # realm names
+accent:         "#FF8C00"   # commits ahead, changed files, the context bar
+alert:          "#FF3366"   # commits behind, suspect entries, context past 80%

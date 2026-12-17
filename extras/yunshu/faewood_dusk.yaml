@@ -1,0 +1,15 @@
+# cryo_themes faewood_dusk: theme for the yunshu banner and status line (mcx banner, mcx statusline).
+# Use it from ~/.local/share/mcx/local/persona.yaml:
+#   theme: faewood_dusk
+#   theme_dirs: [~/NeovimAdaptus/cryo_themes.nvim/extras/yunshu]
+
+cloud:          "#BCA3EC"   # clouds
+ridge:          "#7F8AE6"   # mountain ridge and mist
+heading_top:    "#EDA85D"   # block letters, top half
+heading_bottom: "#A07FE3"   # block letters, bottom half
+title:          "#EDA85D"   # name, tagline line, panel titles (bold)
+text:           "#E6D9C3"   # values
+label:          "#A39488"   # labels, rules, panel borders, quiet text
+realm:          "#7AB4EC"   # realm names
+accent:         "#F8DA81"   # commits ahead, changed files, the context bar
+alert:          "#E5707E"   # commits behind, suspect entries, context past 80%

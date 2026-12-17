@@ -1,0 +1,15 @@
+# cryo_themes sleeping_forest: theme for the yunshu banner and status line (mcx banner, mcx statusline).
+# Use it from ~/.local/share/mcx/local/persona.yaml:
+#   theme: sleeping_forest
+#   theme_dirs: [~/NeovimAdaptus/cryo_themes.nvim/extras/yunshu]
+
+cloud:          "#5FA59D"   # clouds
+ridge:          "#A67B92"   # mountain ridge and mist
+heading_top:    "#FFC252"   # block letters, top half
+heading_bottom: "#7FC4BC"   # block letters, bottom half
+title:          "#FFC252"   # name, tagline line, panel titles (bold)
+text:           "#DFDCD6"   # values
+label:          "#6E8B75"   # labels, rules, panel borders, quiet text
+realm:          "#5FA59D"   # realm names
+accent:         "#ECC04F"   # commits ahead, changed files, the context bar
+alert:          "#B85D5D"   # commits behind, suspect entries, context past 80%

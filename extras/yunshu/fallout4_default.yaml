@@ -1,0 +1,15 @@
+# cryo_themes fallout4_default: theme for the yunshu banner and status line (mcx banner, mcx statusline).
+# Use it from ~/.local/share/mcx/local/persona.yaml:
+#   theme: fallout4_default
+#   theme_dirs: [~/NeovimAdaptus/cryo_themes.nvim/extras/yunshu]
+
+cloud:          "#2cbba0"   # clouds
+ridge:          "#20807d"   # mountain ridge and mist
+heading_top:    "#90ffb7"   # block letters, top half
+heading_bottom: "#23D962"   # block letters, bottom half
+title:          "#23D962"   # name, tagline line, panel titles (bold)
+text:           "#23D962"   # values
+label:          "#1b733e"   # labels, rules, panel borders, quiet text
+realm:          "#2cbba0"   # realm names
+accent:         "#36cc68"   # commits ahead, changed files, the context bar
+alert:          "#90ffb7"   # commits behind, suspect entries, context past 80%
